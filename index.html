@@ -1,6 +1,51 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Runaway Wheel!</title><link rel="stylesheet" href="style.css"></head>
-<body><main><h1>Runaway Wheel!</h1><p class="meta">A mobile arcade game by Atalay Corp. · Türkçe adı: Teker Kaçtı!</p>
-<p><a href="privacy/">Privacy Policy</a> · <a href="privacy/tr/">Gizlilik Politikası</a></p>
-<p>Contact: <a href="mailto:atalayy56@gmail.com">atalayy56@gmail.com</a></p><footer>© 2026 Atalay Corp.</footer></main></body></html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Teker Kaçtı! — Runaway Wheel!</title>
+<meta name="description" content="Usta'nın arabasından bir teker koptu, yokuş aşağı gidiyor. Teker Kaçtı! (Runaway Wheel!) Android için ücretsiz 3D arcade oyunu.">
+<meta name="theme-color" content="#171412"><meta property="og:title" content="Teker Kaçtı! — Runaway Wheel!"><meta property="og:description" content="Usta'nın arabasından bir teker koptu. Yokuş aşağı gidiyor. Tutabilene aşk olsun."><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><meta property="og:url" content="https://tastylando.github.io/runaway-wheel/"><meta property="og:image" content="https://tastylando.github.io/runaway-wheel/assets/img/paylas.jpg">
+<link rel="icon" href="assets/img/ikon.png"><link rel="preload" href="assets/font/lastik.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="assets/font/fredoka.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="site.css"></head>
+<body>
+<nav class="ust" id="ust" aria-label="Hızlı bağlantılar"><a class="ust-indir" href="https://play.google.com/store/apps/details?id=com.atalaycorp.lastikfirlat" data-y="indirKisa">Oyunu indir</a><a href="privacy/tr/" data-y="gizlilikKisa">Gizlilik</a><button id="dil" type="button" aria-label="English">EN</button></nav>
+<main>
+<section class="sahne" id="sahne">
+  <div class="arka" aria-hidden="true"></div>
+  <div class="yazi">
+    <h1 class="logo" id="logo" aria-label="Teker Kaçtı!"></h1>
+    <p class="alt" data-y="alt">Usta'nın arabasından bir teker koptu. Yokuş aşağı gidiyor. Tutabilene aşk olsun.</p>
+    <a class="indir" id="indir" href="https://play.google.com/store/apps/details?id=com.atalaycorp.lastikfirlat"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.5l16-9.1c.5-.3.5-1 0-1.3l-16-9.4c-.4-.3-.9 0-.9.5z"/></svg><span><small data-y="indirUst">Google Play'den</small><b data-y="indir">Ücretsiz indir</b></span></a>
+  </div>
+  <img class="kart" id="kart" src="assets/img/firlat.webp" alt="" width="640" height="1142">
+  <div class="los" id="los"></div>
+  <canvas id="tuval" aria-hidden="true"></canvas>
+  <button class="dokun" id="dokun" type="button" aria-label="Uyuyan Teker'e dokun"></button>
+  <div class="balonlar" id="balonlar" aria-live="polite"></div>
+  <div class="karart" id="karart"></div>
+  <div class="fis-yer" id="fisYer"></div>
+  <button class="gec" id="gec" type="button" data-y="gec">Geç</button>
+</section>
+
+<section class="oynanis">
+  <div class="adim"><img src="assets/img/kasa.webp" loading="lazy" width="640" height="1142" alt="Teker kasaları parçalıyor"><div><h2 data-y="a1">Ger, bırak.</h2><p data-y="a1p">Sapanı ne kadar gerersen teker o kadar uçar. Gerisi yokuşun ve senin parmağının işi.</p></div></div>
+  <div class="adim ters"><img src="assets/img/kopru.webp" loading="lazy" width="640" height="1142" alt="Gece köprüsünde teker"><div><h2 data-y="a2">Köyden geç.</h2><p data-y="a2p">Tavuk var, saman var, köprü var, gece var. Hepsinin ortasından geçiyorsun, özür de dilemiyorsun.</p></div></div>
+  <div class="adim"><img src="assets/img/baca.webp" loading="lazy" width="640" height="1142" alt="Yıkılan fabrika bacası"><div><h2 data-y="a3">Bacayı indir.</h2><p data-y="a3p">Yolun sonunda Paslı Çark'ın fabrikası duruyor. Uzun süre durmuyor.</p></div></div>
+</section>
+
+<section class="ahali">
+  <h2 data-y="ahali">Köyün ahalisi</h2>
+  <ul>
+    <li><img src="assets/img/teker.webp" loading="lazy" width="700" height="700" alt="Teker"><h3>Teker</h3><p data-y="teker">Konuşmaz. Bakar. Sonra bir şey kırılır.</p></li>
+    <li><img src="assets/img/usta.webp" loading="lazy" width="700" height="700" alt="Usta"><h3>Usta</h3><p data-y="usta">Yirmi yıldır her şeyi aynı çekiçle tamir ediyor.</p></li>
+    <li><img src="assets/img/cark.webp" loading="lazy" width="700" height="700" alt="Paslı Çark"><h3 data-y="carkAd">Paslı Çark</h3><p data-y="cark">Köyün müdürü. Köyün bundan haberi yok.</p></li>
+  </ul>
+</section>
+</main>
+<footer>
+  <a class="indir" href="https://play.google.com/store/apps/details?id=com.atalaycorp.lastikfirlat"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.5l16-9.1c.5-.3.5-1 0-1.3l-16-9.4c-.4-.3-.9 0-.9.5z"/></svg><span><small data-y="indirUst">Google Play'den</small><b data-y="indir">Ücretsiz indir</b></span></a>
+  <p><a href="privacy/tr/" hreflang="tr">Gizlilik Politikası</a> <a href="privacy/" hreflang="en">Privacy Policy</a></p>
+  <p><span data-y="iletisim">İletişim:</span> <a href="mailto:atalayy56@gmail.com">atalayy56@gmail.com</a></p>
+  <p class="hak">© 2026 Atalay Corp.</p>
+  <button class="cizgi" id="cizgi" type="button" aria-label="Çizgi"><i></i><i></i></button>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body></html>
