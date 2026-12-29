@@ -71,3 +71,10 @@ footer{overflow:clip}html{overflow-x:clip}html:has(.filmde){overflow:hidden}
 @media (max-width:640px){.gec{bottom:auto;top:calc(62px + env(safe-area-inset-top))}.arka{background-size:auto max(66%,470px);background-position:42% 100%}.arka:before{content:"";position:absolute;inset:auto 0 calc(max(66%,470px) - 90px);height:92px;background:linear-gradient(var(--komur) 20%,#17141200)}.adim,.adim.ters{gap:18px}.adim p{font-size:16.5px}.ahali ul{grid-template-columns:1fr;gap:34px}.ahali img{max-width:250px}.oynanis{padding-inline:16px}}
 @media (max-height:700px) and (max-width:640px){.alt{margin:4px 20px 12px;font-size:16px}}
 @media (prefers-reduced-motion:reduce){.cizgi i:after{animation:none}.ahali img,.indir{transition:none}}
+
+#stats{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(490px,94vw);max-height:65vh;overflow:auto;padding:14px 18px;background:#241a14;color:#fff5df;border:1px solid #ad926c;border-radius:16px;box-shadow:0 4px 20px #0006;z-index:110;font:500 15px/1.35 Fredoka,system-ui,sans-serif}
+#stats>div+div{display:flex;gap:10px;margin-top:10px}
+#stats button,#stats-options{font:600 16px Fredoka,system-ui,sans-serif;min-height:44px;cursor:pointer}
+#stats button{flex:1;border:0;border-radius:10px;background:#fbeedd;color:#241a14}
+#stats button:hover,#stats button:focus-visible{background:#fbaa1e}
+#stats-options{color:#fbeedd;background:transparent;text-decoration:underline;border:0}
